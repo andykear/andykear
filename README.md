@@ -13,7 +13,9 @@ A reasoning skill, not a knowledge file. It makes the model challenge its own fi
 **[FileMaker AI Vocabulary](https://github.com/andykear/FileMaker-AI-vocabulary)**\
 Every FileMaker 26 function and script step in ~7,000 tokens, so an AI stops inventing things that don't exist. The cheapest way to make any model better at FileMaker.
 
-**---XML---**
+**---XML---**\
+From FileMaker 26.1.1 onwards we have the Claris Agentic Development Kit (ADK), which makes the XML route largely
+redundant. These remain for specialised use and for files on FileMaker 26.0 and earlier.
 
 **[Clockwork Inspector](https://github.com/andykear/FileMaker-XML-inspector-open-source)** (SaXML)\
 Drop in a Save as XML export. Unreferenced fields tiered by confidence, broken references, script call tree, relationship graph drawn from the real TO geometry, layout wireframes, and a diff between two versions down to the calculation line.
