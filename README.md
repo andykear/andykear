@@ -21,20 +21,19 @@ From FileMaker 26.1.1 onwards we have the Claris Agentic Development Kit (ADK), 
 redundant. These remain for specialised use and for files on FileMaker 26.0 and earlier.
 
 **[Clockwork Inspector](https://github.com/andykear/FileMaker-XML-inspector-open-source)** (SaXML)\
-Drop in a Save as XML export. Unreferenced fields tiered by confidence, broken references, script call tree, relationship graph drawn from the real TO geometry, layout wireframes, and a diff between two versions down to the calculation line.
-Every check is documented, so the findings are defensible in front of a client.
+Comprehensive audit for a Save as XML export.
 
 **[XML Scrubber](https://github.com/andykear/FileMaker-XML-scrubber)** (SaXML + others)\
-Strips API keys, passwords and internal hostnames out of FileMaker XML before you hand it to an AI tool.
+Removes keys, passwords and hostnames from FileMaker XML before you hand it to an AI.
 
 **[Script XML Skill](https://github.com/andykear/FileMaker-XMLsnippet-Claude-Skill)** (XMSS, XMSC, XMFN)\
-The full script step ID dictionary, plus the hidden paste-handler rules that decide whether your XML survives the trip into FileMaker.
+The script step ID dictionary and hidden rules for pasting script XML.
 
 **[Layout XML Skill](https://github.com/andykear/FileMaker-XMLsnippet-Layout-Claude-Skill)** (XML2)\
-All 18 layout object types mapped, every flag decoded, element order confirmed against native output. Verified across 45+ layouts in 10 production files.
+All 18 layout object types and their flags checked against native output.
 
 **[Field, Table & Value List Definitions](https://github.com/andykear/FileMaker-XML-field-definitions)** (XMFD, XMTB, XMVL)\
-Field, table and value list definition XML — auto-enter, validation, storage, calculation options, and the three value list source arms — verified down to the individual option level.
+Definition XML decoded done to each individual option.
 
 
 **---Research / Specialist---**
