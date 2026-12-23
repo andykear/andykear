@@ -11,7 +11,7 @@ lists at you. It holds its view when you push back without a reason, and changes
 Measured prompts for Claris ADK on existing FileMaker files, tested against planted problems, with the full bench.
 
 **[FileMaker Second Opinion](https://github.com/andykear/FileMaker-second-opinion)**\
-A reasoning skill, not a knowledge file. It makes the model challenge its own first answer on exactly the problems where the common FileMaker solution works in a demo and fails silently in production, and it forces a proper read of Claris Help, Notes and platform sections included, before any behaviour claim is made. Built and refined against production work. New, and the piece the rest of this page stacks under.
+Makes Claude check its own FileMaker answers before you rely on them. It catches the ones that work in a demo and fail on a live system, and makes it read the whole Claris Help page, including the Notes, where the exceptions often are.
 
 **[FileMaker AI Vocabulary](https://github.com/andykear/FileMaker-AI-vocabulary)**\
 Every FileMaker 26 function and script step in ~7,000 tokens, so an AI stops inventing things that don't exist. The cheapest way to make any model better at FileMaker.
