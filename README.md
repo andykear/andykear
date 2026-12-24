@@ -8,7 +8,7 @@ lists at you. It holds its view when you push back without a reason, and changes
 ## FileMaker AI, Skills, & Research
 
 **[ADK-prompts-that-work](https://github.com/andykear/ADK-prompts-that-work)**\
-Measured prompts for Claris ADK on existing FileMaker files, tested against planted problems, with the full bench.
+(9) Measured prompts for Claris ADK on existing FileMaker files, tested against planted problems, with the full bench.
 
 **[FileMaker Second Opinion](https://github.com/andykear/FileMaker-second-opinion)**\
 Makes Claude check its own FileMaker answers before you rely on them. It catches the ones that work in a demo and fail on a live system, and makes it read the whole Claris Help page, including the Notes, where the exceptions often are.
